@@ -1,0 +1,60 @@
+<emphasis level="strong">Chapter One: The Storm</emphasis>
+
+<break time="1s"/>
+
+<prosody rate="slow" pitch="low">
+It was a dark and stormy night.
+</prosody>
+Thunder rumbled across the valley, <break time="500ms"/>
+<emphasis level="strong">shaking the very foundations</emphasis> of the old mansion.
+
+<break time="1s"/>
+
+Sarah stood at the entrance, <break time="500ms"/> her hand trembling on the doorknob.
+
+<prosody volume="soft" rate="slow" pitch="high">
+"Hello? Is anyone there?"
+</prosody>
+she whispered nervously.
+
+<break time="2s"/>
+
+<prosody rate="fast" pitch="high">
+A sudden crash from upstairs made her jump!
+</prosody>
+
+<prosody rate="medium" pitch="default">
+Her heart pounding, she took a deep breath and stepped inside.
+</prosody>
+
+<break time="2s"/>
+
+<emphasis level="strong">Chapter Two: The Discovery</emphasis>
+
+<break time="1s"/>
+
+The hallway was <emphasis level="moderate">long and narrow</emphasis>,
+lined with dusty portraits whose eyes seemed to follow her every move.
+
+<prosody rate="slow">
+One step. <break time="500ms"/>
+Two steps. <break time="500ms"/>
+Three steps.
+</prosody>
+
+<break time="1s"/>
+
+<prosody pitch="low" rate="slow" volume="soft">
+"Welcome home, Sarah,"
+</prosody>
+a voice echoed from the darkness.
+
+<break time="1s"/>
+
+<prosody rate="fast" pitch="high" volume="loud">
+She spun around, but there was no one there!
+</prosody>
+
+<break time="2s"/>
+
+This was going to be a <emphasis level="strong">very long night</emphasis>.

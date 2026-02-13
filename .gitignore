@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+bin/
+include/
+lib/
+pyvenv.cfg
+
+# Output files
+output/
+*.mp3
+*.wav
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials (NEVER commit these!)
+*.json
+!package.json
+!tsconfig.json
+credentials/
+.env
+.env.*
+.envrc

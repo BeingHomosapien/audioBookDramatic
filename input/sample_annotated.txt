@@ -1,0 +1,38 @@
+[BGMUSIC:mystery]
+<emphasis level="strong">Chapter One: The Beginning</emphasis>
+
+<break time="1s"/>
+
+It was a bright cold day in April, <break time="500ms"/> and the clocks were striking <emphasis level="strong">thirteen</emphasis>.
+<break time="1s"/>
+[BGMUSIC:orchestral_calm]
+This is a sample text file to test your audiobook converter.
+
+<break time="1s"/>
+
+You can replace this with any text you want to convert into an audiobook.
+<break time="1s"/>
+The converter will read this entire file and generate an audio file.
+
+<break time="2s"/>
+
+[BGMUSIC:orchestral_calm]
+<emphasis level="strong">Chapter Two: The Journey</emphasis>
+
+<break time="1s"/>
+
+<prosody rate="medium">As you develop this app further, you might want to add features like:</prosody>
+<break time="1s"/>
+- Chapter detection and splitting
+<break time="500ms"/>
+- Multiple voice options
+<break time="500ms"/>
+- Adjustable speed and pitch
+<break time="500ms"/>
+- Progress indicators for long texts
+<break time="500ms"/>
+- Support for different input formats like PDF or EPUB
+
+<break time="1s"/>
+
+<prosody pitch="high" volume="loud">Happy coding!</prosody>

@@ -1,0 +1,18 @@
+Chapter One: The Beginning
+
+It was a bright cold day in April, and the clocks were striking thirteen.
+This is a sample text file to test your audiobook converter.
+
+You can replace this with any text you want to convert into an audiobook.
+The converter will read this entire file and generate an audio file.
+
+Chapter Two: The Journey
+
+As you develop this app further, you might want to add features like:
+- Chapter detection and splitting
+- Multiple voice options
+- Adjustable speed and pitch
+- Progress indicators for long texts
+- Support for different input formats like PDF or EPUB
+
+Happy coding!

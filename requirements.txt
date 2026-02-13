@@ -1,0 +1,6 @@
+pyttsx3==2.90
+gTTS==2.5.0
+pydub==0.25.1
+audioop-lts>=0.2.0  # Required for pydub on Python 3.13+
+google-cloud-texttospeech>=2.14.0
+google-genai>=1.0.0

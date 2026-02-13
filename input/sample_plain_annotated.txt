@@ -1,0 +1,32 @@
+[BGMUSIC:mystery]
+Chapter One: The Discovery
+
+<break time="1s"/>
+
+[SFX:ambient_rain]
+The rain <emphasis level="strong">hammered</emphasis> against the windows as Sarah stood in the old library. She had been searching for hours, and her patience was wearing thin.
+
+<break time="1s"/>
+
+<prosody volume="soft">"There has to be <emphasis level="strong">something</emphasis> here,"</prosody> she muttered to herself, running her fingers along the dusty spines of ancient books.
+
+<break time="1.5s"/>
+
+Then she saw it. A leather-bound journal, tucked away in the darkest corner of the highest shelf. [SFX:heartbeat] <prosody rate="fast">Her heart raced</prosody> as she pulled it down.
+
+<break time="1s"/>
+
+The first page was dated <emphasis level="strong">1847</emphasis>. The handwriting was elegant but hurried, as if the author had been racing against time.
+
+<break time="1.5s"/>
+
+<prosody pitch="low" rate="slow" volume="soft">"My dearest reader,"</prosody> it began. <break time="500ms"/><prosody pitch="low" rate="slow">"If you have found this journal, then you are the <emphasis level="strong">one</emphasis> I have been waiting for. <break time="750ms"/>What I am about to tell you will change <emphasis level="strong">everything</emphasis> you thought you knew about this town."</prosody>
+
+<break time="2s"/>
+
+<prosody rate="slow">Sarah's hands trembled as she turned the page.</prosody> Outside, [SFX:thunder] thunder rolled across the sky, and the lights flickered once, twice, then went out completely.
+[BGMUSIC:dark_ambient]
+
+<break time="1s"/>
+
+<prosody volume="soft" pitch="low" rate="slow">She was alone in the darkness, with only the journal and its <emphasis level="strong">secrets</emphasis>.</prosody>
